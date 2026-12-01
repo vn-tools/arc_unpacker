@@ -250,7 +250,7 @@ class GplPreambleCheck(Check):
     def scan(self, file):
         count = False
         for line in file.lines:
-            if re.search('Copyright.*rr-', line):
+            if re.search('Copyright.*dash', line):
                 count += 1
         if count == 0:
             yield Problem(file, 'Missing copyright preamble')

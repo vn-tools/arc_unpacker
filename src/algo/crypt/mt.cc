@@ -1,5 +1,5 @@
 // Copyright (C) 1997 by Makoto Matsumoto and Takuji Nishimura
-// Copyright (C) 2016 by rr-
+// Copyright (C) 2016 by dash
 //
 // This file is part of arc_unpacker.
 //
